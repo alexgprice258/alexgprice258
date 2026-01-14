@@ -1,16 +1,26 @@
-## Hi there 👋
+# Alex Price
 
-<!--
-**alexgprice258/alexgprice258** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring full-stack developer building projects with **HTML, CSS, JavaScript, React**, and **Git/GitHub**.  
+I’m focused on learning the fundamentals and shipping real projects end-to-end.
 
-Here are some ideas to get you started:
+## Featured Projects
+- **Mini Discord (React + Vite + Tailwind/DaisyUI)** — chat-style UI, channels, routing.
+- (Currently in progress)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Single-Page CV (Roadmap.sh project)** — basic HTML resume page + GitHub Pages.
+  - Repo: https://github.com/alexgprice258/CV
+  - Live: https://alexgprice258.github.io/CV/
+
+## Skills
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Tools:** Git, GitHub, VS Code, Vite
+- **STEM/Technical:** VEXcode (Robotics), Autodesk Inventor (3D Modeling), basic circuitry/soldering, shop tools & safety
+
+## Currently Learning
+- JavaScript fundamentals (arrays, functions, DOM)
+- React (components, props/state, routing)
+- Backend basics (Node.js/Express) — upcoming
+
+## Links
+- GitHub: https://github.com/alexgprice258
+- LinkedIn: https://www.linkedin.com/in/alexander-price-2470ab38b/?trk=opento_sprofile_topcard
